@@ -16,7 +16,7 @@
 | Promises kept, when 50 / 80 / 90 / 95% was promised | 49 / 80 / 90 / 94% |
 | Legs between their good and their bad day (meant: 90%) | 91% |
 
-An earlier version of this project had already looked at this week, so it is a check and not a sealed exam. Every choice was made on earlier days.
+An earlier version of this project had already looked at this week, so it isn't a fully independent test, although every choice was made on earlier days.
 
 **What the network adds.** The same gradient boosting model was trained with more and more knowledge about the two hubs, and judged on the 7,421 legs of the last week:
 

@@ -80,7 +80,7 @@ B(h)=\frac{\sum_{l\ni h}(T_l-O_l)^+}{\sum_k\sum_{l\ni k}(T_l-O_l)^+}
 
 The five hubs that should be repaired first are all among the six with the largest breach share, and five of the 1,579 hubs known before the test week carry a quarter of all the minutes beyond the map's time.
 
-## What came of it
+## Results
 
 All results come from a last week that took no part in any choice.
 
@@ -91,7 +91,7 @@ All results come from a last week that took no part in any choice.
 | **Five hubs to repair** | They would avoid **13% of the late trips** and save **923 truck hours** in one week |
 | **The effect on the network** | Every late hour avoided at the five hubs avoids another **33 minutes** at hubs without a repair |
 
-## The methods around it
+## Supporting methods
 
 PERT, CPM and the spatial model support the two models above. They turn the estimates into a promise and follow a delay through the network.
 
@@ -191,10 +191,10 @@ curl -X POST http://127.0.0.1:8000/cascade -H "Content-Type: application/json" \
 - **What a late minute costs.** The price of ₹8 is an assumption, and every sum in rupees depends on it.
 - **How the rest of the year looks.** The data covers three weeks of autumn 2018, without Diwali.
 - **Whether full trucks are faster.** Only 23 of 2,783 corridors have tried both kinds. Notebook 3 describes the trial that would answer it.
-- **The last week is a check and not a sealed exam,** since an earlier version of this project had already seen it. Every choice here was made on the days before.
+- **How it does on a fully independent week.** An earlier version of this project had already seen the last week. Every choice here was made on the days before it, yet newer data would be the better test.
 
 ## Credits
 
 The brief came from the Consulting & Analytics Club, IIT Guwahati, and the data is Delhivery's public trip data. It is not affiliated with Delhivery. Map times: OSRM. Postcodes: [GeoNames](https://www.geonames.org), CC BY 4.0. Typeface: Archivo, SIL Open Font License. Edits assisted by AI.
 
-**Read along the way.** Grover and Leskovec, *node2vec* (2016). Friedman, *Greedy function approximation: a gradient boosting machine* (2001). Freeman, *A set of measures of centrality based on betweenness* (1977). Page and others, *The PageRank citation ranking* (1999). Ribeiro, Singh and Guestrin, *"Why should I trust you?"* (2016). Moder and Rodgers, *Judgment estimates of the moments of PERT type distributions* (1968). Ord, *Estimation methods for models of spatial interaction* (1975). Anselin, *Local indicators of spatial association* (1995). LeSage and Pace, *Introduction to Spatial Econometrics* (2009). Lee and Yu, *Estimation of spatial autoregressive panel data models with fixed effects* (2010).
+**References.** Grover and Leskovec, *node2vec* (2016). Friedman, *Greedy function approximation: a gradient boosting machine* (2001). Freeman, *A set of measures of centrality based on betweenness* (1977). Page and others, *The PageRank citation ranking* (1999). Ribeiro, Singh and Guestrin, *"Why should I trust you?"* (2016). Moder and Rodgers, *Judgment estimates of the moments of PERT type distributions* (1968). Ord, *Estimation methods for models of spatial interaction* (1975). Anselin, *Local indicators of spatial association* (1995). LeSage and Pace, *Introduction to Spatial Econometrics* (2009). Lee and Yu, *Estimation of spatial autoregressive panel data models with fixed effects* (2010).
