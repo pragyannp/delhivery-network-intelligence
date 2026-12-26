@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "delhivery-network-intelligence"
+version = "2.0.0"
+description = "Node2Vec and gradient boosting on Delhivery's network: arrival times, delays and the hubs to repair first"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = ["duckdb>=1.1", "fastapi>=0.115", "lightgbm>=4.5", "matplotlib>=3.9", "networkx>=3.3", "numpy>=2.0", "pandas>=2.2", "threadpoolctl>=3.5", "pyarrow>=17", "pydantic>=2.8", "scikit-learn>=1.5", "scipy>=1.13", "uvicorn>=0.30"]
+
+[project.optional-dependencies]
+dev = ["httpx>=0.27", "ipykernel>=6.29", "jupyterlab>=4.2", "pytest>=8", "ruff>=0.6"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+network_intelligence = ["assets/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+extend-exclude = ["notebooks"]
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "SIM", "C4", "RUF", "NPY", "PD"]
+ignore = ["PD010", "RUF001", "RUF002", "PD011"]
+
+[tool.ruff.lint.pycodestyle]
+max-line-length = 140
+
+[tool.ruff.lint.per-file-ignores]
+"src/network_intelligence/training.py" = ["E501", "B905"]  # the progress page is one long string
+"scripts/export_for_website.py" = ["E501"]  # long rows of numbers

@@ -1,0 +1,866 @@
+{
+ "build": {
+  "rules checked": 9,
+  "legs that break one": 34
+ },
+ "train": {
+  "shift": [
+   -0.06156203702814761,
+   0.0025123782384547377,
+   0.11059960584632798
+  ],
+  "z": {
+   "0.50": -0.15721670955306818,
+   "0.80": 0.6394566915953668,
+   "0.90": 1.2947315448922916,
+   "0.95": 2.0590841355432246
+  },
+  "trips": 4664
+ },
+ "test": {
+  "legs": 7421,
+  "new roads": 286,
+  "ladder": {
+   "the map": {
+    "mean error (min)": 207.489,
+    "median error (min)": 105.0,
+    "error / total time (%)": 70.469,
+    "within 15% (%)": 0.431,
+    "on new roads (min)": 267.654
+   },
+   "the map times a constant": {
+    "mean error (min)": 133.886,
+    "median error (min)": 52.1,
+    "error / total time (%)": 45.471,
+    "within 15% (%)": 20.429,
+    "on new roads (min)": 177.369
+   },
+   "what the route usually takes": {
+    "mean error (min)": 52.941,
+    "median error (min)": 21.565,
+    "error / total time (%)": 17.98,
+    "within 15% (%)": 54.305,
+    "on new roads (min)": 177.369
+   },
+   "habits of similar roads (kriging)": {
+    "mean error (min)": 66.334,
+    "median error (min)": 24.848,
+    "error / total time (%)": 22.529,
+    "within 15% (%)": 46.368,
+    "on new roads (min)": 151.421
+   },
+   "boosted trees without the network": {
+    "mean error (min)": 47.715,
+    "median error (min)": 18.971,
+    "error / total time (%)": 16.205,
+    "within 15% (%)": 57.944,
+    "on new roads (min)": 151.038
+   },
+   "boosted trees with the network": {
+    "mean error (min)": 47.413,
+    "median error (min)": 18.985,
+    "error / total time (%)": 16.103,
+    "within 15% (%)": 57.998,
+    "on new roads (min)": 145.126
+   }
+  },
+  "better by (min)": {
+   "the map": [
+    160.07564145352265,
+    153.79287417258007,
+    166.55618155912518
+   ],
+   "the map times a constant": [
+    86.47313505276804,
+    81.58523055598349,
+    91.56685526641041
+   ],
+   "what the route usually takes": [
+    5.527638793117223,
+    4.46259114541411,
+    6.6132724792399875
+   ],
+   "habits of similar roads (kriging)": [
+    18.92111924377649,
+    17.345158874649417,
+    20.594960680018477
+   ],
+   "boosted trees without the network": [
+    0.3024072061731444,
+    -0.020527037647628456,
+    0.6306909320172615
+   ],
+   "without the network, new roads": [
+    5.911238426701191,
+    2.401317660991976,
+    9.441422901801646
+   ]
+  },
+  "between a and b (%)": 90.86376499124107,
+  "trips": 3610,
+  "kept": {
+   "0.5": 0.49113573407202216,
+   "0.8": 0.7994459833795013,
+   "0.9": 0.9013850415512465,
+   "0.95": 0.9412742382271468
+  },
+  "trip errors": {
+   "mean error (min)": 72.48240258114329,
+   "median error (min)": 33.13458480121715,
+   "error / total time (%)": 14.199702794390227,
+   "within 15% (%)": 55.34626038781163
+  },
+  "promises": {
+   "the map, times a constant": {
+    "kept (%)": 76.07,
+    "promised (h)": 17.19,
+    "late minutes per trip": 38.45,
+    "cost (min)": 713.13
+   },
+   "what the route usually takes, times a constant": {
+    "kept (%)": 78.03,
+    "promised (h)": 9.81,
+    "late minutes per trip": 26.22,
+    "cost (min)": 208.99
+   },
+   "PERT on the model's three points": {
+    "kept (%)": 79.94,
+    "promised (h)": 9.37,
+    "late minutes per trip": 24.17,
+    "cost (min)": 172.55
+   }
+  }
+ },
+ "decide": {
+  "standing share of truck time (%)": 32.18765424875378,
+  "late trips in the test week": 724,
+  "trips": 3610,
+  "late hours in the test week": 1454.4053415691621,
+  "late minutes by kind (%)": {
+   "road": 32.9,
+   "unloading": 43.5,
+   "waiting to leave": 23.6
+  },
+  "late minutes at the top 5 hubs (%)": 20.321728026634506,
+  "avoidable standing hours": 7788.181295323436,
+  "avoidable standing at the five (%)": 33.759650816108255,
+  "handed on per late minute": 1.1677659622746905,
+  "one hour late: connections missed (%)": 5.4872792706573925,
+  "one hour late: hours lost if missed": 21.28132913735934,
+  "the five": [
+   "Gurgaon_Bilaspur_HB (Haryana)",
+   "Bangalore_Nelmngla_H (Karnataka)",
+   "Bhiwandi_Mankoli_HB (Maharashtra)",
+   "Hyderabad_Shamshbd_H (Telangana)",
+   "Kolkata_Dankuni_HB (West Bengal)"
+  ],
+  "the three": [
+   "Bangalore_Nelmngla_H (Karnataka)",
+   "Bhiwandi_Mankoli_HB (Maharashtra)",
+   "Hyderabad_Shamshbd_H (Telangana)"
+  ],
+  "truck hours saved in the test week": 922.6302852183388,
+  "truck hours saved (%)": 2.533481725723329,
+  "loads that catch an earlier truck (%)": 3.2243964509453686,
+  "parcel hours gained per truck hour": 0.3080653275502229,
+  "plans": [
+   {
+    "hubs": 1,
+    "rule": "best plan",
+    "days": "seen",
+    "gap": 0.0,
+    "late trips avoided (%)": 1.93,
+    "late minutes avoided (%)": 4.89,
+    "late trips": 913
+   },
+   {
+    "hubs": 1,
+    "rule": "best plan",
+    "days": "unseen",
+    "gap": 0.0,
+    "late trips avoided (%)": 2.07,
+    "late minutes avoided (%)": 2.54,
+    "late trips": 709
+   },
+   {
+    "hubs": 1,
+    "rule": "busiest hubs",
+    "days": "seen",
+    "gap": 0.0,
+    "late trips avoided (%)": 3.54,
+    "late minutes avoided (%)": 1.71,
+    "late trips": 898
+   },
+   {
+    "hubs": 1,
+    "rule": "busiest hubs",
+    "days": "unseen",
+    "gap": 0.0,
+    "late trips avoided (%)": 2.76,
+    "late minutes avoided (%)": 1.96,
+    "late trips": 704
+   },
+   {
+    "hubs": 2,
+    "rule": "best plan",
+    "days": "seen",
+    "gap": 0.0,
+    "late trips avoided (%)": 6.55,
+    "late minutes avoided (%)": 8.85,
+    "late trips": 870
+   },
+   {
+    "hubs": 2,
+    "rule": "best plan",
+    "days": "unseen",
+    "gap": 0.0,
+    "late trips avoided (%)": 6.08,
+    "late minutes avoided (%)": 4.54,
+    "late trips": 680
+   },
+   {
+    "hubs": 2,
+    "rule": "busiest hubs",
+    "days": "seen",
+    "gap": 0.0,
+    "late trips avoided (%)": 8.16,
+    "late minutes avoided (%)": 5.79,
+    "late trips": 855
+   },
+   {
+    "hubs": 2,
+    "rule": "busiest hubs",
+    "days": "unseen",
+    "gap": 0.0,
+    "late trips avoided (%)": 6.63,
+    "late minutes avoided (%)": 3.87,
+    "late trips": 676
+   },
+   {
+    "hubs": 3,
+    "rule": "best plan",
+    "days": "seen",
+    "gap": 0.0,
+    "late trips avoided (%)": 10.53,
+    "late minutes avoided (%)": 11.75,
+    "late trips": 833
+   },
+   {
+    "hubs": 3,
+    "rule": "best plan",
+    "days": "unseen",
+    "gap": 0.0,
+    "late trips avoided (%)": 9.39,
+    "late minutes avoided (%)": 7.15,
+    "late trips": 656
+   },
+   {
+    "hubs": 3,
+    "rule": "busiest hubs",
+    "days": "seen",
+    "gap": 0.0,
+    "late trips avoided (%)": 12.14,
+    "late minutes avoided (%)": 8.76,
+    "late trips": 818
+   },
+   {
+    "hubs": 3,
+    "rule": "busiest hubs",
+    "days": "unseen",
+    "gap": 0.0,
+    "late trips avoided (%)": 9.94,
+    "late minutes avoided (%)": 6.54,
+    "late trips": 652
+   },
+   {
+    "hubs": 5,
+    "rule": "best plan",
+    "days": "seen",
+    "gap": 0.0,
+    "late trips avoided (%)": 15.57,
+    "late minutes avoided (%)": 15.26,
+    "late trips": 786
+   },
+   {
+    "hubs": 5,
+    "rule": "best plan",
+    "days": "unseen",
+    "gap": 0.0,
+    "late trips avoided (%)": 12.71,
+    "late minutes avoided (%)": 10.73,
+    "late trips": 632
+   },
+   {
+    "hubs": 5,
+    "rule": "busiest hubs",
+    "days": "seen",
+    "gap": 0.0,
+    "late trips avoided (%)": 15.57,
+    "late minutes avoided (%)": 10.49,
+    "late trips": 786
+   },
+   {
+    "hubs": 5,
+    "rule": "busiest hubs",
+    "days": "unseen",
+    "gap": 0.0,
+    "late trips avoided (%)": 13.12,
+    "late minutes avoided (%)": 9.1,
+    "late trips": 629
+   },
+   {
+    "hubs": 8,
+    "rule": "best plan",
+    "days": "seen",
+    "gap": 0.0,
+    "late trips avoided (%)": 18.8,
+    "late minutes avoided (%)": 18.65,
+    "late trips": 756
+   },
+   {
+    "hubs": 8,
+    "rule": "best plan",
+    "days": "unseen",
+    "gap": 0.0,
+    "late trips avoided (%)": 16.02,
+    "late minutes avoided (%)": 13.15,
+    "late trips": 608
+   },
+   {
+    "hubs": 8,
+    "rule": "busiest hubs",
+    "days": "seen",
+    "gap": 0.0,
+    "late trips avoided (%)": 19.55,
+    "late minutes avoided (%)": 16.17,
+    "late trips": 749
+   },
+   {
+    "hubs": 8,
+    "rule": "busiest hubs",
+    "days": "unseen",
+    "gap": 0.0,
+    "late trips avoided (%)": 16.44,
+    "late minutes avoided (%)": 12.02,
+    "late trips": 605
+   },
+   {
+    "hubs": 10,
+    "rule": "best plan",
+    "days": "seen",
+    "gap": 0.0,
+    "late trips avoided (%)": 20.19,
+    "late minutes avoided (%)": 20.25,
+    "late trips": 743
+   },
+   {
+    "hubs": 10,
+    "rule": "best plan",
+    "days": "unseen",
+    "gap": 0.0,
+    "late trips avoided (%)": 17.54,
+    "late minutes avoided (%)": 14.06,
+    "late trips": 597
+   },
+   {
+    "hubs": 10,
+    "rule": "busiest hubs",
+    "days": "seen",
+    "gap": 0.0,
+    "late trips avoided (%)": 22.45,
+    "late minutes avoided (%)": 18.84,
+    "late trips": 722
+   },
+   {
+    "hubs": 10,
+    "rule": "busiest hubs",
+    "days": "unseen",
+    "gap": 0.0,
+    "late trips avoided (%)": 18.37,
+    "late minutes avoided (%)": 14.44,
+    "late trips": 591
+   },
+   {
+    "hubs": 15,
+    "rule": "best plan",
+    "days": "seen",
+    "gap": 0.0,
+    "late trips avoided (%)": 23.09,
+    "late minutes avoided (%)": 23.01,
+    "late trips": 716
+   },
+   {
+    "hubs": 15,
+    "rule": "best plan",
+    "days": "unseen",
+    "gap": 0.0,
+    "late trips avoided (%)": 19.75,
+    "late minutes avoided (%)": 18.28,
+    "late trips": 581
+   },
+   {
+    "hubs": 15,
+    "rule": "busiest hubs",
+    "days": "seen",
+    "gap": 0.0,
+    "late trips avoided (%)": 26.32,
+    "late minutes avoided (%)": 21.17,
+    "late trips": 686
+   },
+   {
+    "hubs": 15,
+    "rule": "busiest hubs",
+    "days": "unseen",
+    "gap": 0.0,
+    "late trips avoided (%)": 22.65,
+    "late minutes avoided (%)": 16.31,
+    "late trips": 560
+   },
+   {
+    "hubs": 20,
+    "rule": "best plan",
+    "days": "seen",
+    "gap": 0.0,
+    "late trips avoided (%)": 25.46,
+    "late minutes avoided (%)": 25.05,
+    "late trips": 694
+   },
+   {
+    "hubs": 20,
+    "rule": "best plan",
+    "days": "unseen",
+    "gap": 0.0,
+    "late trips avoided (%)": 20.86,
+    "late minutes avoided (%)": 22.86,
+    "late trips": 573
+   },
+   {
+    "hubs": 20,
+    "rule": "busiest hubs",
+    "days": "seen",
+    "gap": 0.0,
+    "late trips avoided (%)": 28.03,
+    "late minutes avoided (%)": 22.03,
+    "late trips": 670
+   },
+   {
+    "hubs": 20,
+    "rule": "busiest hubs",
+    "days": "unseen",
+    "gap": 0.0,
+    "late trips avoided (%)": 25.0,
+    "late minutes avoided (%)": 19.47,
+    "late trips": 543
+   }
+  ]
+ },
+ "spread": {
+  "habits": {
+   "slow roads, the trucks": {
+    "Moran": 0.18917707916679566,
+    "p": 0.001,
+    "rho": 0.31407204970539865,
+    "se": 0.04073284162423533,
+    "loglik": -432.07238743345755,
+    "size, at home": -0.015626288841280325,
+    "size, elsewhere": -0.005750569109350849,
+    "robust": {
+     "lag": [
+      1.4663543068927825,
+      0.22592178398436957
+     ],
+     "error": [
+      1.7838619245366993,
+      0.18167581853996553
+     ]
+    }
+   },
+   "slow roads, the map": {
+    "Moran": 0.20057988407478022,
+    "p": 0.001,
+    "rho": 0.4858197052977808,
+    "se": 0.0419160116753124,
+    "loglik": -404.48199371252036,
+    "size, at home": -0.006153652897237765,
+    "size, elsewhere": -0.005415342331283234,
+    "robust": {
+     "lag": [
+      0.06231443311074544,
+      0.8028745865170976
+     ],
+     "error": [
+      0.006531479494793118,
+      0.9355870355562691
+     ]
+    }
+   },
+   "slow roads, Node2Vec": {
+    "Moran": 0.18729109066475658,
+    "p": 0.001,
+    "rho": 0.42299971872608433,
+    "se": 0.04178807665476793,
+    "loglik": -415.5930389150079,
+    "size, at home": -0.00660337530646855,
+    "size, elsewhere": -0.00458976304228282,
+    "robust": {
+     "lag": [
+      2.447362687546873,
+      0.11772251098416701
+     ],
+     "error": [
+      2.0682152093465396,
+      0.1503974370668422
+     ]
+    }
+   },
+   "waiting, the trucks": {
+    "Moran": 0.17034455997552334,
+    "p": 0.001,
+    "rho": 0.1783680596744506,
+    "se": 0.03579907688073358,
+    "loglik": -1305.3036233735297,
+    "size, at home": 0.23020593469989956,
+    "size, elsewhere": 0.04154062759168437,
+    "robust": {
+     "lag": [
+      0.7729278163094723,
+      0.37931283013461115
+     ],
+     "error": [
+      0.3018990252611241,
+      0.5826943445751382
+     ]
+    }
+   },
+   "waiting, the map": {
+    "Moran": 0.12298029570506419,
+    "p": 0.001,
+    "rho": 0.3546905715655875,
+    "se": 0.04885957540351217,
+    "loglik": -1293.8355232860297,
+    "size, at home": 0.23598075054969977,
+    "size, elsewhere": 0.12399926116092802,
+    "robust": {
+     "lag": [
+      0.5348663615719119,
+      0.4645680946651798
+     ],
+     "error": [
+      0.6954776120715113,
+      0.4043074673777902
+     ]
+    }
+   },
+   "waiting, Node2Vec": {
+    "Moran": 0.11065956500220196,
+    "p": 0.001,
+    "rho": 0.3121285664109935,
+    "se": 0.04959232705226622,
+    "loglik": -1299.353053563844,
+    "size, at home": 0.23137789675762557,
+    "size, elsewhere": 0.10143555408250957,
+    "robust": {
+     "lag": [
+      2.224002877612536,
+      0.1358803568361268
+     ],
+     "error": [
+      0.15202740242621066,
+      0.6966053803220966
+     ]
+    }
+   }
+  },
+  "nights": {
+   "the trucks": {
+    "rho": 0.5930611330191476,
+    "rho se": 0.015094154267649365,
+    "phi": 0.025967827832003874,
+    "phi se": 0.01396535053505981,
+    "eta": 0.040583333351175276,
+    "eta se": 0.019980344397503517,
+    "loglik": -24738.22577936318,
+    "without neighbours": -25332.466175704223
+   },
+   "the map": {
+    "rho": 0.4546216848192131,
+    "rho se": 0.020045083748657825,
+    "phi": 0.045515555809530865,
+    "phi se": 0.014107803721847733,
+    "eta": 0.04359750445810843,
+    "eta se": 0.02823919255755195,
+    "loglik": -25124.62976785785,
+    "without neighbours": -25338.335047868797
+   },
+   "Node2Vec": {
+    "rho": 0.5030431831179099,
+    "rho se": 0.01929070821543358,
+    "phi": 0.04612604569770582,
+    "phi se": 0.014012191197165777,
+    "eta": 0.04623412065967992,
+    "eta se": 0.027512764789122447,
+    "loglik": -25069.30189645972,
+    "without neighbours": -25338.608191670555
+   },
+   "the trucks, reversed": {
+    "rho": 0.5255195049303146,
+    "rho se": 0.015536911974658906,
+    "phi": 0.03662316074070005,
+    "phi se": 0.01396773906844602,
+    "eta": 0.00561893134009747,
+    "eta se": 0.019362433546243184,
+    "loglik": -24865.89929097513,
+    "without neighbours": -25340.002481538144
+   },
+   "the trucks, last week": {
+    "rho": 0.49247126423316295,
+    "rho se": 0.021231029131604275,
+    "phi": 0.1548984840325472,
+    "phi se": 0.019801333285580935,
+    "eta": 0.032592648918647674,
+    "eta se": 0.026223345568159636,
+    "loglik": -12830.850871196762,
+    "without neighbours": -13057.723425057005
+   }
+  },
+  "hubs": 361,
+  "nights of the file": 15,
+  "with the trucks": 0.6956042839559371,
+  "against the trucks": -0.11352644237928144,
+  "waits for trucks due before": [
+   0.09361379110953258,
+   0.020061935414095636,
+   3664.0
+  ],
+  "waits for trucks due after": [
+   0.05187378149304194,
+   0.01693701490329271,
+   3313.0
+  ],
+  "echo by night": [
+   2.129981164437344,
+   0.2920894866836383,
+   0.041405920572464304,
+   0.005966714356361415,
+   0.0008673598892987222
+  ],
+  "multiplier": 2.4704591773586353,
+  "multiplier range": [
+   2.189842215271651,
+   2.7116953423149677
+  ],
+  "multiplier, last week": 2.670589073869637,
+  "same night (%)": 86.21802715698693,
+  "repaired": {
+   "hubs": [
+    "Gurgaon_Bilaspur_HB (Haryana)",
+    "Bangalore_Nelmngla_H (Karnataka)",
+    "Bhiwandi_Mankoli_HB (Maharashtra)",
+    "Hyderabad_Shamshbd_H (Telangana)",
+    "Kolkata_Dankuni_HB (West Bengal)"
+   ],
+   "multipliers": {
+    "Gurgaon_Bilaspur_HB (Haryana)": 2.6475621146754817,
+    "Bangalore_Nelmngla_H (Karnataka)": 2.8116065210487178,
+    "Bhiwandi_Mankoli_HB (Maharashtra)": 2.6588277382701264,
+    "Hyderabad_Shamshbd_H (Telangana)": 2.482700338527339,
+    "Kolkata_Dankuni_HB (West Bengal)": 2.0408572643520966
+   },
+   "late truck hours": 1306.8543055555556,
+   "late truck hours at the five": 157.76319444444457,
+   "saved at the five": 41.20265866804306,
+   "saved elsewhere": 22.832872115307854,
+   "the echo would choose": [
+    "Kanpur_Central_H_6 (Uttar Pradesh)",
+    "Bangalore_Nelmngla_H (Karnataka)",
+    "Hyderabad_Shamshbd_H (Telangana)",
+    "Noida_Sector02_C (Uttar Pradesh)",
+    "Muzaffrpur_Bbganj_I (Bihar)"
+   ],
+   "saved by its choice": 63.264114922652794
+  }
+ },
+ "advantage": {
+  "windows": {
+   "2018-09-27": {
+    "legs": 7421,
+    "models": {
+     "trip data only": {
+      "mean error (min)": 82.68659282419732,
+      "median error (min)": 32.64237481191827,
+      "error / total time (%)": 28.082537524255443,
+      "within 15% (%)": 36.15415712168171,
+      "better by (min)": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "+ Node2Vec": {
+      "mean error (min)": 65.35218283084004,
+      "median error (min)": 23.835028765174343,
+      "error / total time (%)": 22.19531684587686,
+      "within 15% (%)": 48.74006198625522,
+      "better by (min)": [
+       17.33440999335728,
+       16.124180851632488,
+       18.611055320429518
+      ]
+     },
+     "+ centrality, flow importance, breach": {
+      "mean error (min)": 61.829251082827994,
+      "median error (min)": 23.130254799121758,
+      "error / total time (%)": 20.998836743966223,
+      "within 15% (%)": 49.61595472308314,
+      "better by (min)": [
+       20.857341741369314,
+       19.15333240795162,
+       22.558733523722754
+      ]
+     },
+     "+ records of the roads": {
+      "mean error (min)": 47.41706831168103,
+      "median error (min)": 18.97108198352697,
+      "error / total time (%)": 16.104081141474854,
+      "within 15% (%)": 57.98409917800835,
+      "better by (min)": [
+       35.269524512516284,
+       32.78844942807977,
+       37.72816630059774
+      ]
+     }
+    }
+   },
+   "2018-09-25": {
+    "legs": 2628,
+    "models": {
+     "trip data only": {
+      "mean error (min)": 77.10816116844691,
+      "median error (min)": 31.820156401186097,
+      "error / total time (%)": 25.953631832694885,
+      "within 15% (%)": 37.89954337899543,
+      "better by (min)": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "+ Node2Vec": {
+      "mean error (min)": 58.55526899525835,
+      "median error (min)": 22.412613899258375,
+      "error / total time (%)": 19.708962972770614,
+      "within 15% (%)": 51.9406392694064,
+      "better by (min)": [
+       18.55289217318855,
+       16.20948387941941,
+       20.7387577217043
+      ]
+     },
+     "+ centrality, flow importance, breach": {
+      "mean error (min)": 53.715238110395525,
+      "median error (min)": 21.331913567845632,
+      "error / total time (%)": 18.079869790660013,
+      "within 15% (%)": 54.18569254185692,
+      "better by (min)": [
+       23.392923058051387,
+       20.61085879707015,
+       26.092569100372074
+      ]
+     },
+     "+ records of the roads": {
+      "mean error (min)": 43.36652739556946,
+      "median error (min)": 18.194331099017703,
+      "error / total time (%)": 14.596624648178683,
+      "within 15% (%)": 59.51293759512938,
+      "better by (min)": [
+       33.74163377287744,
+       29.679527823122413,
+       38.304039007996245
+      ]
+     }
+    }
+   },
+   "2018-09-23": {
+    "legs": 2146,
+    "models": {
+     "trip data only": {
+      "mean error (min)": 84.91787540725629,
+      "median error (min)": 35.27814746684347,
+      "error / total time (%)": 26.202889638112246,
+      "within 15% (%)": 37.97763280521902,
+      "better by (min)": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "+ Node2Vec": {
+      "mean error (min)": 66.59153531111923,
+      "median error (min)": 26.237025125825504,
+      "error / total time (%)": 20.54797817563638,
+      "within 15% (%)": 49.90680335507921,
+      "better by (min)": [
+       18.326340096137056,
+       16.006922745119926,
+       20.517307278031904
+      ]
+     },
+     "+ centrality, flow importance, breach": {
+      "mean error (min)": 63.1443882382157,
+      "median error (min)": 25.495982715189008,
+      "error / total time (%)": 19.484300900569814,
+      "within 15% (%)": 50.79217148182666,
+      "better by (min)": [
+       21.773487169040585,
+       18.836276256162655,
+       24.514487625050158
+      ]
+     },
+     "+ records of the roads": {
+      "mean error (min)": 50.77784953282865,
+      "median error (min)": 20.816553199084993,
+      "error / total time (%)": 15.668389970760904,
+      "within 15% (%)": 57.08294501397949,
+      "better by (min)": [
+       34.14002587442764,
+       30.104292844777294,
+       38.45591182891401
+      ]
+     }
+    }
+   }
+  },
+  "centrality": {
+   "Gurgaon_Bilaspur_HB (Haryana)": 0.2114,
+   "Hyderabad_Shamshbd_H (Telangana)": 0.1089,
+   "Bangalore_Nelmngla_H (Karnataka)": 0.0937,
+   "Kolkata_Dankuni_HB (West Bengal)": 0.0929,
+   "Pune_Tathawde_H (Maharashtra)": 0.0719,
+   "Sonipat_Kundli_H (Haryana)": 0.0645,
+   "Chandigarh_Mehmdpur_H (Punjab)": 0.0503,
+   "Guwahati_Hub (Assam)": 0.0441
+  },
+  "flow_importance": {
+   "Gurgaon_Bilaspur_HB (Haryana)": 0.0187,
+   "Bangalore_Nelmngla_H (Karnataka)": 0.014,
+   "Hyderabad_Shamshbd_H (Telangana)": 0.0125,
+   "Chandigarh_Mehmdpur_H (Punjab)": 0.0103,
+   "Bhiwandi_Mankoli_HB (Maharashtra)": 0.0089,
+   "Pune_Tathawde_H (Maharashtra)": 0.0082,
+   "Kolkata_Dankuni_HB (West Bengal)": 0.0082,
+   "Sonipat_Kundli_H (Haryana)": 0.0063
+  },
+  "breach_share": {
+   "Gurgaon_Bilaspur_HB (Haryana)": 0.0915,
+   "Bangalore_Nelmngla_H (Karnataka)": 0.053,
+   "Bhiwandi_Mankoli_HB (Maharashtra)": 0.047,
+   "Hyderabad_Shamshbd_H (Telangana)": 0.0284,
+   "Pune_Tathawde_H (Maharashtra)": 0.0262,
+   "Kolkata_Dankuni_HB (West Bengal)": 0.0254,
+   "Chandigarh_Mehmdpur_H (Punjab)": 0.0244,
+   "Sonipat_Kundli_H (Haryana)": 0.0184
+  },
+  "breach share of the top five (%)": 24.611042345532894,
+  "hubs": 1579
+ }
+}

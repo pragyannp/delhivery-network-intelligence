@@ -1,0 +1,14 @@
+# The exact versions the results were made with
+duckdb==1.5.3
+fastapi==0.136.1
+lightgbm==4.6.0
+matplotlib==3.10.8
+networkx==3.6.1
+numpy==2.4.6
+pandas==3.0.3
+pyarrow==27.0.0
+pydantic==2.13.3
+scikit-learn==1.9.0
+scipy==1.17.1
+uvicorn==0.46.0
+threadpoolctl==3.8.0
